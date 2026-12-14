@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for the Keka Adaptive browser extension. Learn how attendance information is processed and stored locally.">
+  <meta name="color-scheme" content="light dark">
+  <title>Keka Adaptive Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f4f7fb;
+      --surface: #ffffff;
+      --ink: #17243a;
+      --muted: #4e6077;
+      --line: #dce4ee;
+      --accent: #1559a6;
+      --soft: #edf5ff;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 1rem/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    .wrap { width: min(100% - 2rem, 820px); margin: 0 auto; }
+    header { padding: 3.5rem 0 1.8rem; }
+    h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; letter-spacing: -.04em; }
+    .metadata { color: var(--muted); margin: 0; }
+    main {
+      background: var(--surface);
+      padding: clamp(1.25rem, 5vw, 3rem);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 8px 35px rgba(25, 45, 75, .05);
+    }
+    section + section { border-top: 1px solid var(--line); margin-top: 1.65rem; padding-top: 1.65rem; }
+    h2 { font-size: 1.25rem; line-height: 1.35; margin: 0 0 .65rem; letter-spacing: -.015em; }
+    p { margin: 0; }
+    ul { margin: .65rem 0 0; padding-left: 1.3rem; }
+    li + li { margin-top: .35rem; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .contact { background: var(--soft); padding: 1rem 1.25rem; border-radius: 12px; }
+    .contact p + p { margin-top: .5rem; }
+    footer { padding: 1.5rem 0 2rem; color: var(--muted); font-size: .875rem; }
+    @media (max-width: 480px) {
+      header { padding-top: 2rem; }
+      main { border-radius: 14px; }
+      .contact { padding: 1rem; }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --page: #101824;
+        --surface: #192333;
+        --ink: #f2f6fc;
+        --muted: #b5c3d5;
+        --line: #344357;
+        --accent: #9bc8ff;
+        --soft: #21364f;
+      }
+    }
+    @media print {
+      :root { color-scheme: light; --ink: #111; --muted: #444; --line: #ddd; --surface: #fff; --page: #fff; --soft: #fff; --accent: #111; }
+      .wrap { width: 100%; }
+      header, main { padding: 0; }
+      main { border: 0; box-shadow: none; }
+      header { margin-bottom: 1.5rem; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1>Keka Adaptive Privacy Policy</h1>
+    <p class="metadata"><strong>Effective date:</strong> <time datetime="2026-12-09">9 December 2026</time></p>
+    <p class="metadata"><strong>Product:</strong> Keka Adaptive</p>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>Overview</h2>
+      <p>Keka Adaptive is an independent Manifest V3 Chrome extension designed to help users track and understand their Keka attendance hours. All attendance data is processed locally within the browser.</p>
+    </section>
+    <section>
+      <h2>Data Usage</h2>
+      <ul>
+        <li>Reads attendance information from supported Keka pages through DOM-based extraction.</li>
+        <li>Calculates gross, effective, remaining, and break hours, along with expected day-end.</li>
+        <li>Stores attendance cache, organizational policies, and preferences locally using browser storage or IndexedDB.</li>
+        <li>Provides optional local punch reminders.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Privacy and Security</h2>
+      <p>Keka Adaptive does not:</p>
+      <ul>
+        <li>Submit punches or modify attendance records.</li>
+        <li>Transmit attendance data to external servers.</li>
+        <li>Sell, share, or transfer personal data to third parties.</li>
+        <li>Use analytics, advertisements, telemetry, or third-party trackers.</li>
+        <li>Load or execute remotely hosted code.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>Storage:</strong> Saves attendance cache, policies, and preferences.</li>
+        <li><strong>Alarms:</strong> Evaluates scheduled reminders.</li>
+        <li><strong>Notifications:</strong> Provides optional punch reminders.</li>
+        <li><strong>Tabs:</strong> Locates or opens Keka attendance pages for synchronization.</li>
+        <li><strong>Host access:</strong> Reads attendance information only on supported Keka pages.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Data Retention</h2>
+      <p>All extension data remains on your device. Users can remove it by clearing extension storage or uninstalling the extension.</p>
+    </section>
+    <section>
+      <h2>Affiliation</h2>
+      <p>Keka Adaptive is independently developed and is not affiliated with, sponsored by, endorsed by, or an official product of Keka.</p>
+    </section>
+    <section>
+      <h2>Policy Updates</h2>
+      <p>This policy may be updated to reflect changes in functionality, permissions, or privacy requirements.</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <div class="contact">
+        <p>For privacy-related questions, feedback, or support, please contact:</p>
+        <p><strong>Email:</strong> <a href="mailto:kalpeshrajora799@gmail.com">kalpeshrajora799@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Keka Adaptive</footer>
+</body>
+</html>
